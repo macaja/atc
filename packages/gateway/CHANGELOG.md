@@ -2,14 +2,15 @@
 
 ## [8.0.0](https://github.com/zgeoff/atc/compare/@atc/gateway@7.14.0...@atc/gateway@8.0.0) (2026-12-08)
 
-
 ### ⚠ BREAKING CHANGES
 
-* a client built on an earlier release cannot talk to this daemon, and an error body of the gateway's /rpc route no longer holds a status field.
+- a client built on an earlier release cannot talk to this daemon, and an error body of the
+  gateway's /rpc route no longer holds a status field.
 
 ### Features
 
-* move to orpc 2.0 ([#1566](https://github.com/zgeoff/atc/issues/1566)) ([7c4c976](https://github.com/zgeoff/atc/commit/7c4c976749c0a9e1ac7965fd898465070d2488b5))
+- move to orpc 2.0 ([#1566](https://github.com/zgeoff/atc/issues/1566))
+  ([7c4c976](https://github.com/zgeoff/atc/commit/7c4c976749c0a9e1ac7965fd898465070d2488b5))
 
 ## [7.14.0](https://github.com/zgeoff/atc/compare/@atc/gateway@7.13.0...@atc/gateway@7.14.0) (2026-12-05)
 

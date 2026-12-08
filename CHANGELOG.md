@@ -2,19 +2,21 @@
 
 ## [10.0.0](https://github.com/zgeoff/atc/compare/@zgeoff/atc@9.3.0...@zgeoff/atc@10.0.0) (2026-12-08)
 
-
 ### ⚠ BREAKING CHANGES
 
-* a client built on an earlier release cannot talk to this daemon, and an error body of the gateway's /rpc route no longer holds a status field.
+- a client built on an earlier release cannot talk to this daemon, and an error body of the
+  gateway's /rpc route no longer holds a status field.
 
 ### Features
 
-* move to orpc 2.0 ([#1566](https://github.com/zgeoff/atc/issues/1566)) ([7c4c976](https://github.com/zgeoff/atc/commit/7c4c976749c0a9e1ac7965fd898465070d2488b5))
-
+- move to orpc 2.0 ([#1566](https://github.com/zgeoff/atc/issues/1566))
+  ([7c4c976](https://github.com/zgeoff/atc/commit/7c4c976749c0a9e1ac7965fd898465070d2488b5))
 
 ### Bug Fixes
 
-* **review:** drop the duplicate project-testing rule ([#1553](https://github.com/zgeoff/atc/issues/1553)) ([f41e5d2](https://github.com/zgeoff/atc/commit/f41e5d223fa854ab735b544cc3af40eb54f10a35))
+- **review:** drop the duplicate project-testing rule
+  ([#1553](https://github.com/zgeoff/atc/issues/1553))
+  ([f41e5d2](https://github.com/zgeoff/atc/commit/f41e5d223fa854ab735b544cc3af40eb54f10a35))
 
 ## [9.3.0](https://github.com/zgeoff/atc/compare/@zgeoff/atc@9.2.1...@zgeoff/atc@9.3.0) (2026-12-05)
 
